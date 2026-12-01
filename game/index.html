@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WHITEOUT — Seven Nights on the Frozen Ridge</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a1622; height: 100%; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; background: #dfe8f2; box-shadow: 0 0 60px rgba(0,0,0,.8); }
+  #hint {
+    position: fixed; left: 50%; bottom: 10px; transform: translateX(-50%);
+    color: #cfe3ff; font: 12px/1.4 system-ui, sans-serif; opacity: .55;
+    text-shadow: 0 1px 2px #000; pointer-events: none; white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
